@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html class="scroll-smooth" lang="id">
+<head>
+    <meta charset="utf-8">
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <title>Emping Kencana | Tradisi Renyah dalam Setiap Gigitan</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;family=Source+Serif+4:wght@600;700&amp;display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+    
+    <!-- Load Tailwind Configuration -->
+    <script src="js/tailwind-config.js" id="tailwind-config"></script>
+    
+    <!-- Load Custom Styles -->
+    <link href="css/style.css" rel="stylesheet">
+</head>
+<body class="bg-background text-on-surface font-body-md overflow-x-hidden scroll-smooth">
+    
+    <!-- TopNavBar -->
+    <nav class="fixed top-0 w-full z-50 bg-background/90 dark:bg-background/90 backdrop-blur-md">
+        <div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop flex justify-between items-center h-20">
+            <a class="font-headline-sm text-headline-sm text-primary dark:text-primary-fixed-dim font-bold cursor-pointer" href="#beranda">Emping Kencana</a>
+            <div class="hidden md:flex gap-8 items-center">
+                <a class="nav-link text-on-surface-variant dark:text-on-surface-variant hover:text-primary transition-colors duration-300 font-body-md text-body-md" href="#beranda">Beranda</a>
+                <a class="nav-link text-on-surface-variant dark:text-on-surface-variant hover:text-primary transition-colors duration-300 font-body-md text-body-md" href="#produk">Produk</a>
+                <a class="nav-link text-on-surface-variant dark:text-on-surface-variant hover:text-primary transition-colors duration-300 font-body-md text-body-md" href="#tentang">Tentang Kami</a>
+                <a class="nav-link text-on-surface-variant dark:text-on-surface-variant hover:text-primary transition-colors duration-300 font-body-md text-body-md active" href="#kontak">Kontak</a>
+            </div>
+            <button class="bg-secondary text-on-primary px-6 py-3 rounded-full font-label-md text-label-md scale-95 active:scale-90 transition-transform hover:opacity-90" onclick="document.getElementById('kontak').scrollIntoView({behavior: 'smooth'})">
+                Pesan Sekarang
+            </button>
+        </div>
+    </nav>
+    
+    <main>
+        <!-- Hero Section -->
+        <section class="relative min-h-screen flex items-center pt-20 transition-all duration-1000 opacity-100 translate-y-0" id="beranda">
+            <div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop grid grid-cols-1 lg:grid-cols-2 gap-gutter items-center">
+                <div class="z-10 order-2 lg:order-1">
+                    <span class="inline-block px-4 py-1 bg-primary-fixed text-on-primary-fixed-variant rounded-full font-label-md text-label-md mb-stack-md">Artisanal Emping Melinjo</span>
+                    <h1 class="font-display-lg-mobile md:font-display-lg text-display-lg-mobile md:text-display-lg text-on-surface mb-stack-lg leading-tight text-balance">
+                        Tradisi Renyah dalam Setiap Gigitan
+                    </h1>
+                    <p class="font-body-lg text-body-lg text-on-surface-variant mb-10 max-w-xl">
+                        Menghadirkan kelezatan emping melinjo kualitas premium yang diproses secara tradisional untuk menjaga cita rasa asli warisan nusantara.
+                    </p>
+                    <div class="flex flex-col sm:flex-row gap-4">
+                        <button class="bg-secondary text-on-primary px-10 py-4 rounded-full font-label-md text-label-md flex items-center justify-center gap-2 heritage-shadow hover:bg-on-secondary-container transition-all" onclick="document.getElementById('kontak').scrollIntoView({behavior: 'smooth'})">
+                            Pesan Sekarang
+                            <span class="material-symbols-outlined">arrow_forward</span>
+                        </button>
+                        <button class="border-2 border-primary text-primary px-10 py-4 rounded-full font-label-md text-label-md hover:bg-primary-fixed transition-all" onclick="document.getElementById('produk').scrollIntoView({behavior: 'smooth'})">
+                            Lihat Produk
+                        </button>
+                    </div>
+                </div>
+                <div class="relative order-1 lg:order-2">
+                    <div class="aspect-square rounded-full overflow-hidden border-[12px] border-surface-container-high heritage-shadow">
+                        <img alt="Emping Kencana Hero Image" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBYOF0Y5ASjrMa-82F-T8oRM4CX6lCLB5OB_xQXCn6GKJbJzvcDgw6phFd1309caa70KbdMIP1sd1VDXikULCAF7bfctNBhIkxURc2lmocTYZyTLlw-w8wU7s7xgrxbK4dEIEjCQ65yw-TSoORg-3eXBoGiVZWAG4H1I8nHRArGkNPNthTC72N8MBs5wVE3-j6vXrrmuAo3THmt_ukqqbRVOUXEgn3ihaqKdM9ADrM52Hm1GaxtD1XaNLuarNXPma-smV6CNJrVvq0">
+                    </div>
+                    <!-- Decorative Elements -->
+                    <div class="absolute -bottom-6 -left-6 bg-white p-6 rounded-xl heritage-shadow flex items-center gap-4 border border-surface-container-highest">
+                        <div class="w-12 h-12 bg-primary-fixed-dim rounded-full flex items-center justify-center">
+                            <span class="material-symbols-outlined text-primary">verified</span>
+                        </div>
+                        <div>
+                            <p class="font-label-md text-label-md text-primary">Kualitas Premium</p>
+                            <p class="text-[10px] text-on-surface-variant">100% Melinjo Pilihan</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Keunggulan Section (Bento Grid) -->
+        <section class="py-section-gap bg-surface-container-low transition-all duration-1000 opacity-100 translate-y-0" id="keunggulan">
+            <div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop">
+                <div class="text-center mb-16">
+                    <h2 class="font-headline-md text-headline-md text-on-surface mb-4">Mengapa Memilih Kami?</h2>
+                    <p class="font-body-md text-body-md text-on-surface-variant">Dedikasi kami pada kualitas menciptakan rasa yang tak terlupakan.</p>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                    <!-- Feature 1 -->
+                    <div class="bg-surface p-8 rounded-xl border border-surface-container-highest flex flex-col items-center text-center hover:scale-[1.02] transition-transform duration-300">
+                        <div class="w-16 h-16 bg-primary-container rounded-2xl flex items-center justify-center mb-6">
+                            <span class="material-symbols-outlined text-on-primary-container text-3xl">nature</span>
+                        </div>
+                        <h3 class="font-headline-sm text-headline-sm mb-4">100% Melinjo Asli</h3>
+                        <p class="font-body-md text-body-md text-on-surface-variant">Hanya menggunakan biji melinjo pilihan terbaik dari petani lokal untuk kualitas tekstur yang padat dan renyah.</p>
+                    </div>
+                    <!-- Feature 2 -->
+                    <div class="bg-surface p-8 rounded-xl border border-surface-container-highest flex flex-col items-center text-center hover:scale-[1.02] transition-transform duration-300">
+                        <div class="w-16 h-16 bg-primary-container rounded-2xl flex items-center justify-center mb-6">
+                            <span class="material-symbols-outlined text-on-primary-container text-3xl">health_and_safety</span>
+                        </div>
+                        <h3 class="font-headline-sm text-headline-sm mb-4">Tanpa Pengawet</h3>
+                        <p class="font-body-md text-body-md text-on-surface-variant">Keamanan pangan adalah prioritas kami. Produk kami bebas dari bahan kimia berbahaya dan pengawet buatan.</p>
+                    </div>
+                    <!-- Feature 3 -->
+                    <div class="bg-surface p-8 rounded-xl border border-surface-container-highest flex flex-col items-center text-center hover:scale-[1.02] transition-transform duration-300">
+                        <div class="w-16 h-16 bg-primary-container rounded-2xl flex items-center justify-center mb-6">
+                            <span class="material-symbols-outlined text-on-primary-container text-3xl">history_edu</span>
+                        </div>
+                        <h3 class="font-headline-sm text-headline-sm mb-4">Resep Turun-temurun</h3>
+                        <p class="font-body-md text-body-md text-on-surface-variant">Menjaga autentisitas rasa melalui metode pengolahan tradisional yang telah diwariskan lintas generasi.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Tentang Kami Section -->
+        <section class="py-section-gap transition-all duration-1000 opacity-100 translate-y-0" id="tentang">
+            <div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop">
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+                    <div class="relative group">
+                        <div class="aspect-[4/3] rounded-xl overflow-hidden heritage-shadow">
+                            <img alt="Proses Tradisional Emping Kencana" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDTqYOE8-rS2MSu7bK3wagFYj9EuSHDWwFccWfo0T9e3kt4rTuUcy2OPMi0oBENpKhWw-oxjo1A0bTT4rnL_OEr-HD7orEoVXGJmXd4GZILcpVUbTzEF_siH8pUkqZjTB0kp3AuiB5sbtguSCH-q49SFE4iRhqRHvYxMfZMVOa_w5WjTa9FMd4gDDE_Tu89AjdrnAdkK_0r3NgNdleCShq1NF-lx51ldNIedbmggmpMRZ9faioWLaklM0OWjQS0gqs-IsKTlda6lkk">
+                        </div>
+                        <div class="absolute -bottom-8 -right-8 w-48 h-48 bg-primary-fixed rounded-xl -z-10 opacity-50"></div>
+                    </div>
+                    <div>
+                        <h2 class="font-headline-md text-headline-md text-on-surface mb-stack-lg">Warisan Tradisi di Era Modern</h2>
+                        <p class="font-body-lg text-body-lg text-on-surface-variant mb-6 leading-relaxed">
+                            Emping Kencana bermula dari sebuah dapur kecil dengan semangat untuk melestarikan kuliner tradisional Indonesia. Kami percaya bahwa proses manual—mulai dari pemilihan melinjo hingga penjemuran di bawah sinar matahari—memberikan jiwa pada setiap keping emping kami.
+                        </p>
+                        <p class="font-body-lg text-body-lg text-on-surface-variant mb-10 leading-relaxed">Kini, kami terus menjaga standar kualitas yang telah membuat pelanggan kami setia selama bertahun-tahun, memastikan setiap keping emping tetap membawa cita rasa yang sama sejak hari pertama.</p>
+                        <div class="grid grid-cols-2 gap-8">
+                            <div>
+                                <p class="font-display-lg text-primary mb-1">15+</p>
+                                <p class="font-label-md text-label-md text-on-surface-variant">Tahun Pengalaman</p>
+                            </div>
+                            <div>
+                                <p class="font-display-lg text-primary mb-1">100%</p>
+                                <p class="font-label-md text-label-md text-on-surface-variant">Bahan Alami</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Produk Unggulan Section -->
+        <section class="py-section-gap bg-surface-container-highest/30 transition-all duration-1000 opacity-100 translate-y-0" id="produk">
+            <div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop">
+                <div class="flex flex-col md:flex-row justify-between items-end mb-16 gap-4">
+                    <div class="max-w-xl">
+                        <h2 class="font-headline-md text-headline-md text-on-surface mb-4">Produk Unggulan Kami</h2>
+                        <p class="font-body-md text-body-md text-on-surface-variant">Satu rasa yang disempurnakan untuk menghadirkan kualitas terbaik bagi Anda.</p>
+                    </div>
+                </div>
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center bg-surface p-8 md:p-12 rounded-[2rem] border border-surface-container-highest heritage-shadow">
+                    <div class="aspect-square rounded-2xl overflow-hidden">
+                        <img alt="Original Klasik Emping Spotlight" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida/AP1WRLujpKAMdb4DG2wXrxM-8QaxnsLWG8KixpiRGuQBltD06xul3VhvEG284ygg9edmqACWBTSuXn87_Kzwry4TO735MCZOcNKpQ5ErNEz7uGLVs7Nvs5KhZ2SykqaYJqwB8_0u8UWnzDNyhkb0lCPmzO1pb3wyBEdLuBMTSyN0ehXrpN_XwNHMgFugRPc6mRBYXS7OZE24Xj_Deat4Crh3uLMb38YZvH4cZFdXucEjsSLSi2VmWlWx_ecSkqY">
+                    </div>
+                    <div class="flex flex-col gap-6">
+                        <div class="flex justify-between items-center">
+                            <h3 class="font-display-lg-mobile md:font-headline-md text-on-surface">Satu Rasa, Sejuta Cerita: Original Klasik</h3>
+                            <span class="font-headline-sm text-primary">Rp 45.000</span>
+                        </div>
+                        <p class="font-body-lg text-on-surface-variant leading-relaxed">Kami memfokuskan seluruh dedikasi kami pada satu rasa yang sempurna. Dibuat dari 100% biji melinjo pilihan dan dibumbui dengan garam laut alami, kami memastikan setiap keping menghadirkan kemurnian rasa tradisi yang tak tertandingi.</p>
+                        <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 py-4 border-y border-surface-container-highest">
+                            <div class="flex items-center gap-2">
+                                <span class="material-symbols-outlined text-primary">check_circle</span>
+                                <span class="font-label-sm">Tanpa Pengawet</span>
+                            </div>
+                            <div class="flex items-center gap-2">
+                                <span class="material-symbols-outlined text-primary">check_circle</span>
+                                <span class="font-label-sm">Garam Laut Alami</span>
+                            </div>
+                            <div class="flex items-center gap-2">
+                                <span class="material-symbols-outlined text-primary">check_circle</span>
+                                <span class="font-label-sm">Tekstur Super Renyah</span>
+                            </div>
+                        </div>
+                        <a class="inline-flex items-center justify-center gap-3 bg-secondary text-on-primary px-10 py-5 rounded-full font-label-md hover:opacity-90 transition-all" href="https://wa.me/6281219527020?text=Halo%20Emping%20Kencana,%20saya%20tertarik%20dan%20ingin%20memesan%20produk%20Anda." target="_blank">
+                            Pesan Sekarang via WhatsApp
+                            <span class="material-symbols-outlined">chat</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- CTA Section -->
+        <section class="py-section-gap transition-all duration-1000 opacity-100 translate-y-0" id="cta">
+            <div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop">
+                <div class="bg-primary-container rounded-[2rem] p-12 md:p-20 text-center relative overflow-hidden">
+                    <div class="absolute inset-0 z-0">
+                        <img alt="Emping Background" class="w-full h-full object-cover opacity-40" src="https://lh3.googleusercontent.com/aida/AP1WRLtGYNJERbMzHKC3OAIxlfUPs77n1eDbtLHNIc2S0iwnHyerdCfLFCN04szG4giDVpedCapFNd6JTK2vqEe7jR8ydJMM0076X6BtBb5u4yX7V0y9bFnLgzHabSUI-KOpaaeb_F63sIKgnnv4Lrieo3emapXAIg-_7Sov4ZkMlFkCgxbtnPWBH7BOXDrxb4QB5FGzHztJggAbxEezXRh6YfZAdaExLqmSURNfAaSQ-GwsNyY0SwREftCBjV4">
+                    </div>
+                    <div class="absolute inset-0 bg-gradient-to-b from-primary-container/80 to-primary-container z-0"></div>
+                    <div class="relative z-10 max-w-3xl mx-auto">
+                        <h2 class="font-display-lg-mobile md:font-display-lg text-on-primary-container mb-stack-lg text-balance">Nikmati Kelezatan Tradisi Sekarang</h2>
+                        <p class="font-body-lg text-on-primary-container/90 mb-10 leading-relaxed">Tersedia dalam berbagai ukuran kemasan untuk dinikmati bersama keluarga atau sebagai buah tangan spesial yang membawa kehangatan tradisi.</p>
+                        <a class="inline-flex items-center gap-3 bg-white text-primary px-12 py-5 rounded-full font-headline-sm heritage-shadow hover:scale-[1.02] transition-all active:scale-95" href="https://wa.me/6281219527020?text=Halo%20Emping%20Kencana,%20saya%20tertarik%20dan%20ingin%20memesan%20produk%20Anda." target="_blank">
+                            Hubungi via WhatsApp
+                            <span class="material-symbols-outlined">chat</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    
+    <!-- Footer -->
+    <footer class="bg-surface-container-highest dark:bg-surface-container-highest w-full py-stack-lg" id="kontak">
+        <div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop grid grid-cols-1 md:grid-cols-3 gap-stack-lg">
+            <!-- Brand & About -->
+            <div class="flex flex-col gap-4">
+                <span class="font-headline-sm text-headline-sm text-primary dark:text-primary-fixed-dim font-bold">Emping Kencana</span>
+                <p class="font-body-md text-body-md text-on-surface-variant opacity-80">
+                    Produsen emping melinjo tradisional berkualitas premium dengan standar global. Menjaga rasa, mengutamakan kualitas.
+                </p>
+            </div>
+            
+            <!-- Links -->
+            <div class="flex flex-col gap-4">
+                <h4 class="font-label-md text-label-md text-primary uppercase tracking-widest">Navigasi</h4>
+                <ul class="flex flex-col gap-3 font-body-md text-body-md text-on-surface-variant">
+                    <li class=""><a class="nav-link hover:text-primary transition-colors" href="#beranda">Beranda</a></li>
+                    <li class=""><a class="nav-link hover:text-primary transition-colors" href="#produk">Produk</a></li>
+                    <li class=""><a class="nav-link hover:text-primary transition-colors" href="#tentang">Tentang Kami</a></li>
+                    <li class=""><a class="nav-link hover:text-primary transition-colors" href="#kontak">Kontak</a></li>
+                </ul>
+            </div>
+            
+            <!-- Contact -->
+            <div class="flex flex-col gap-4">
+                <h4 class="font-label-md text-label-md text-primary uppercase tracking-widest">Hubungi Kami</h4>
+                <div class="flex items-start gap-3 font-body-md text-body-md text-on-surface-variant">
+                    <span class="material-symbols-outlined text-primary">location_on</span>
+                    <p class="">Jl. Melinjo Raya No. 42, Bantul, DI Yogyakarta</p>
+                </div>
+                <div class="flex items-center gap-3 font-body-md text-body-md text-on-surface-variant">
+                    <span class="material-symbols-outlined text-primary">call</span>
+                    <p class="">+62 812-1952-7020</p>
+                </div>
+                <div class="flex items-center gap-3 font-body-md text-body-md text-on-surface-variant">
+                    <span class="material-symbols-outlined text-primary">mail</span>
+                    <p class="">halo@empingkencana.com</p>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Copyright -->
+        <div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop mt-stack-lg pt-stack-lg border-t border-surface-container">
+            <p class="font-body-md text-body-md text-center text-on-surface-variant opacity-60">
+                © 2024 Emping Kencana. Tradisi Lokal, Kualitas Global.
+            </p>
+        </div>
+    </footer>
+    
+    <!-- Load Custom Script -->
+    <script src="js/script.js"></script>
+
+</body>
+</html>
