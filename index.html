@@ -8,15 +8,10 @@
     <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;family=Source+Serif+4:wght@600;700&amp;display=swap" rel="stylesheet">
     <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
     
-    <!-- Load Tailwind Configuration -->
     <script src="js/tailwind-config.js" id="tailwind-config"></script>
-    
-    <!-- Load Custom Styles -->
     <link href="css/style.css" rel="stylesheet">
 </head>
 <body class="bg-background text-on-surface font-body-md overflow-x-hidden scroll-smooth">
-    
-    <!-- TopNavBar -->
     <nav class="fixed top-0 w-full z-50 bg-background/90 dark:bg-background/90 backdrop-blur-md">
         <div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop flex justify-between items-center h-20">
             <a class="font-headline-sm text-headline-sm text-primary dark:text-primary-fixed-dim font-bold cursor-pointer" href="#beranda">Emping Kencana</a>
@@ -33,7 +28,6 @@
     </nav>
     
     <main>
-        <!-- Hero Section -->
         <section class="relative min-h-screen flex items-center pt-20 transition-all duration-1000 opacity-100 translate-y-0" id="beranda">
             <div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop grid grid-cols-1 lg:grid-cols-2 gap-gutter items-center">
                 <div class="z-10 order-2 lg:order-1">
@@ -58,7 +52,6 @@
                     <div class="aspect-square rounded-full overflow-hidden border-[12px] border-surface-container-high heritage-shadow">
                         <img alt="Emping Kencana Hero Image" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBYOF0Y5ASjrMa-82F-T8oRM4CX6lCLB5OB_xQXCn6GKJbJzvcDgw6phFd1309caa70KbdMIP1sd1VDXikULCAF7bfctNBhIkxURc2lmocTYZyTLlw-w8wU7s7xgrxbK4dEIEjCQ65yw-TSoORg-3eXBoGiVZWAG4H1I8nHRArGkNPNthTC72N8MBs5wVE3-j6vXrrmuAo3THmt_ukqqbRVOUXEgn3ihaqKdM9ADrM52Hm1GaxtD1XaNLuarNXPma-smV6CNJrVvq0">
                     </div>
-                    <!-- Decorative Elements -->
                     <div class="absolute -bottom-6 -left-6 bg-white p-6 rounded-xl heritage-shadow flex items-center gap-4 border border-surface-container-highest">
                         <div class="w-12 h-12 bg-primary-fixed-dim rounded-full flex items-center justify-center">
                             <span class="material-symbols-outlined text-primary">verified</span>
@@ -72,7 +65,6 @@
             </div>
         </section>
         
-        <!-- Keunggulan Section (Bento Grid) -->
         <section class="py-section-gap bg-surface-container-low transition-all duration-1000 opacity-100 translate-y-0" id="keunggulan">
             <div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop">
                 <div class="text-center mb-16">
@@ -80,7 +72,6 @@
                     <p class="font-body-md text-body-md text-on-surface-variant">Dedikasi kami pada kualitas menciptakan rasa yang tak terlupakan.</p>
                 </div>
                 <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
-                    <!-- Feature 1 -->
                     <div class="bg-surface p-8 rounded-xl border border-surface-container-highest flex flex-col items-center text-center hover:scale-[1.02] transition-transform duration-300">
                         <div class="w-16 h-16 bg-primary-container rounded-2xl flex items-center justify-center mb-6">
                             <span class="material-symbols-outlined text-on-primary-container text-3xl">nature</span>
@@ -88,7 +79,6 @@
                         <h3 class="font-headline-sm text-headline-sm mb-4">100% Melinjo Asli</h3>
                         <p class="font-body-md text-body-md text-on-surface-variant">Hanya menggunakan biji melinjo pilihan terbaik dari petani lokal untuk kualitas tekstur yang padat dan renyah.</p>
                     </div>
-                    <!-- Feature 2 -->
                     <div class="bg-surface p-8 rounded-xl border border-surface-container-highest flex flex-col items-center text-center hover:scale-[1.02] transition-transform duration-300">
                         <div class="w-16 h-16 bg-primary-container rounded-2xl flex items-center justify-center mb-6">
                             <span class="material-symbols-outlined text-on-primary-container text-3xl">health_and_safety</span>
@@ -96,7 +86,6 @@
                         <h3 class="font-headline-sm text-headline-sm mb-4">Tanpa Pengawet</h3>
                         <p class="font-body-md text-body-md text-on-surface-variant">Keamanan pangan adalah prioritas kami. Produk kami bebas dari bahan kimia berbahaya dan pengawet buatan.</p>
                     </div>
-                    <!-- Feature 3 -->
                     <div class="bg-surface p-8 rounded-xl border border-surface-container-highest flex flex-col items-center text-center hover:scale-[1.02] transition-transform duration-300">
                         <div class="w-16 h-16 bg-primary-container rounded-2xl flex items-center justify-center mb-6">
                             <span class="material-symbols-outlined text-on-primary-container text-3xl">history_edu</span>
@@ -108,7 +97,6 @@
             </div>
         </section>
         
-        <!-- Tentang Kami Section -->
         <section class="py-section-gap transition-all duration-1000 opacity-100 translate-y-0" id="tentang">
             <div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop">
                 <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
@@ -139,7 +127,6 @@
             </div>
         </section>
         
-        <!-- Produk Unggulan Section -->
         <section class="py-section-gap bg-surface-container-highest/30 transition-all duration-1000 opacity-100 translate-y-0" id="produk">
             <div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop">
                 <div class="flex flex-col md:flex-row justify-between items-end mb-16 gap-4">
@@ -181,7 +168,6 @@
             </div>
         </section>
         
-        <!-- CTA Section -->
         <section class="py-section-gap transition-all duration-1000 opacity-100 translate-y-0" id="cta">
             <div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop">
                 <div class="bg-primary-container rounded-[2rem] p-12 md:p-20 text-center relative overflow-hidden">
@@ -202,7 +188,6 @@
         </section>
     </main>
     
-    <!-- Footer -->
     <footer class="bg-surface-container-highest dark:bg-surface-container-highest w-full py-stack-lg" id="kontak">
         <div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop grid grid-cols-1 md:grid-cols-3 gap-stack-lg">
             <!-- Brand & About -->
@@ -213,7 +198,6 @@
                 </p>
             </div>
             
-            <!-- Links -->
             <div class="flex flex-col gap-4">
                 <h4 class="font-label-md text-label-md text-primary uppercase tracking-widest">Navigasi</h4>
                 <ul class="flex flex-col gap-3 font-body-md text-body-md text-on-surface-variant">
@@ -224,7 +208,6 @@
                 </ul>
             </div>
             
-            <!-- Contact -->
             <div class="flex flex-col gap-4">
                 <h4 class="font-label-md text-label-md text-primary uppercase tracking-widest">Hubungi Kami</h4>
                 <div class="flex items-start gap-3 font-body-md text-body-md text-on-surface-variant">
@@ -242,7 +225,6 @@
             </div>
         </div>
         
-        <!-- Copyright -->
         <div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop mt-stack-lg pt-stack-lg border-t border-surface-container">
             <p class="font-body-md text-body-md text-center text-on-surface-variant opacity-60">
                 © 2024 Emping Kencana. Tradisi Lokal, Kualitas Global.
@@ -250,7 +232,6 @@
         </div>
     </footer>
     
-    <!-- Load Custom Script -->
     <script src="js/script.js"></script>
 
 </body>

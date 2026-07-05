@@ -1,4 +1,3 @@
-// Smooth Scroll Logic
 document.querySelectorAll('a[href^="#"]').forEach(anchor => {
     anchor.addEventListener('click', function (e) {
         e.preventDefault();
@@ -17,7 +16,6 @@ document.querySelectorAll('a[href^="#"]').forEach(anchor => {
     });
 });
 
-// Simple Scroll Reveal Effect
 const observerOptions = {
     threshold: 0.1,
     rootMargin: '0px 0px -50px 0px'
@@ -37,7 +35,6 @@ document.querySelectorAll('section').forEach(section => {
     revealObserver.observe(section);
 });
 
-// Navigation Active State Toggle with Intersection Observer
 const activeObserverOptions = {
     threshold: 0.3,
     rootMargin: '-80px 0px 0px 0px'
@@ -59,7 +56,6 @@ const activeObserver = new IntersectionObserver((entries) => {
     });
 }, activeObserverOptions);
 
-// Sections to track for active state
 const observedSections = ['beranda', 'produk', 'tentang', 'kontak'];
 observedSections.forEach(id => {
     const el = document.getElementById(id);
